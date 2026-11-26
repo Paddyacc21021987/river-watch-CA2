@@ -1,0 +1,20 @@
+Controlled browser tests using in-memory fixtures and inline scripts; NOT live service tests. Production URL resolution replaced with a test origin. Browser navigation blocked by environment.
+PASS research tables and chart render
+PASS chart filters, leap year
+PASS normal plan + 10 fresh mock responses
+PASS changed Sheet values + test log captures expectation
+PASS snapshot enabled after retrieval
+PASS failed warning source blocks allocation
+PASS manager answer and trend
+PASS out of scope response
+PASS town filter changes view without changing calculation
+PASS forecast change updates cards, counts and risk filter
+PASS changed warning data escalates both Shannon towns
+PASS what-if banner, return to live plan
+PASS failed Sheet removes previous plan
+PASS mismatched forecast grid blocks allocation
+PASS auto-refresh toggle retrieves fresh dashboard; recovery after failures
+PASS changing equipment and notes updates crew allocation
+PASS simulated Gemini failure preserves calculated answer and forget key
+PASS mobile page width (tables scroll internally)
+PASS no uncaught browser errors

@@ -1,0 +1,23 @@
+PASS 8 towns and 11 exact columns
+PASS below P95 Normal
+PASS at P95 Standby
+PASS at P99 Barriers
+PASS yellow rain no escalation
+PASS orange rain Normal to Standby
+PASS red rain Standby to Barriers
+PASS cap at Barriers with multiple warnings
+PASS wind warning does not escalate
+PASS Roscommon matches both Shannon towns
+PASS expired warning ignored
+PASS warning outside next 48h ignored
+PASS empty array valid; unexpected schema rejected
+PASS invalid county rejected
+PASS invalid override rejected
+PASS Mallow van restriction, no Bandon barrier, crew caps
+PASS crew priority percent above P99
+PASS tie uses higher peak
+PASS Sheet override and what-if do not mutate original row
+PASS missing forecast is Unknown; missing warning incomplete
+PASS forecast date and grid validation
+PASS historical priority and first/last winter counts
+22 automated engine tests passed. Synthetic fixtures; not live source testing.
